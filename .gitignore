@@ -1,0 +1,37 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Frontend build files
+dist/
+**/dist/
+dist-ssr/
+
+# Java and Maven build files
+target/
+**/target/
+*.class
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment and secret files
+.env
+.env.*
+backend/demo/src/main/resources/application.properties
